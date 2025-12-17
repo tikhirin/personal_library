@@ -1,0 +1,224 @@
+{
+    "books": [
+        {
+            "author": "LieArthur",
+            "genre": "Slash",
+            "status": 1,
+            "tags": [
+                "hurt/comfort",
+                "angst",
+                "violence",
+                "major character death"
+            ],
+            "title": "An Earnest Prayer",
+            "year": 2024
+        },
+        {
+            "author": "Vaimeta",
+            "genre": "Gen",
+            "status": 0,
+            "tags": [
+                "AU",
+                "hurt/comfort",
+                "angst",
+                "BAMF"
+            ],
+            "title": "When one thing ends, another can begin",
+            "year": 2020
+        },
+        {
+            "author": "KiaraMGrey",
+            "genre": "Slash",
+            "status": 2,
+            "tags": [
+                "AU",
+                "fluff",
+                "slow burn",
+                "angst"
+            ],
+            "title": "Paper Wings, Glass Hearts",
+            "year": 2019
+        },
+        {
+            "author": "WolfRampant",
+            "genre": "Multi",
+            "status": 1,
+            "tags": [
+                "abuse",
+                "angst",
+                "victim",
+                "hurt/comfort"
+            ],
+            "title": "nobody's watching",
+            "year": 2019
+        },
+        {
+            "author": "ShesAKillerQueen98",
+            "genre": "Slash",
+            "status": 0,
+            "tags": [
+                "soft",
+                "hurt/comfort",
+                "abuse",
+                "fluff"
+            ],
+            "title": "Angel in Cinders",
+            "year": 2020
+        },
+        {
+            "author": "loserchildhotpants",
+            "genre": "Slash",
+            "status": 0,
+            "tags": [
+                "romance",
+                "fluff",
+                "angst",
+                "humor"
+            ],
+            "title": "Madman and a Fool",
+            "year": 2019
+        },
+        {
+            "author": "soft_october",
+            "genre": "Slash",
+            "status": 1,
+            "tags": [
+                "AU",
+                "slow burn",
+                "fluff",
+                "humor"
+            ],
+            "title": "You Might Think I'm Crazy (All I Want is You)",
+            "year": 2019
+        },
+        {
+            "author": "Flammenkobold",
+            "genre": "Gen",
+            "status": 1,
+            "tags": [
+                "AU",
+                "crossover",
+                "character death"
+            ],
+            "title": "A Tree Full of Monkeys",
+            "year": 2013
+        },
+        {
+            "author": "Blackholeca",
+            "genre": "Gen",
+            "status": 2,
+            "tags": [
+                "vigilante",
+                "BAMF",
+                "angst"
+            ],
+            "title": "Pied Piper",
+            "year": 2019
+        },
+        {
+            "author": "LowlyWriter",
+            "genre": "Gen",
+            "status": 0,
+            "tags": [
+                "hurt/comfort",
+                "slow build",
+                "anxiety"
+            ],
+            "title": "Yuuei Survival Guide",
+            "year": 2023
+        },
+        {
+            "author": "Miraculous_Content",
+            "genre": "Get",
+            "status": 2,
+            "tags": [
+                "salt",
+                "hurt/comfort",
+                "AU"
+            ],
+            "title": "Snippets",
+            "year": 2019
+        },
+        {
+            "author": "Im_Sorry_Buddy",
+            "genre": "Get",
+            "status": 1,
+            "tags": [
+                "AU",
+                "angst",
+                "hurt/comfort",
+                "injury"
+            ],
+            "title": "For the Forgotten Ones",
+            "year": 2023
+        },
+        {
+            "author": "Noffermans",
+            "genre": "Multi",
+            "status": 0,
+            "tags": [
+                "injury",
+                "angst",
+                "swearing"
+            ],
+            "title": "I'll always bounce back",
+            "year": 2022
+        },
+        {
+            "author": "Sye_Dye",
+            "genre": "Multi",
+            "status": 0,
+            "tags": [
+                "angst",
+                "hurt/comfort",
+                "sad",
+                "fluff",
+                "slow build"
+            ],
+            "title": "Duplicate The Terror",
+            "year": 2021
+        },
+        {
+            "author": "AcidGreenFlames",
+            "genre": "Slash",
+            "status": 2,
+            "tags": [
+                "violance",
+                "hurt",
+                "history"
+            ],
+            "title": "The Party",
+            "year": 2023
+        },
+        {
+            "author": "Radar1388",
+            "genre": "Get",
+            "status": 0,
+            "tags": [
+                "romance",
+                "fluff",
+                "drama",
+                "hurt/comfort",
+                "slow burn"
+            ],
+            "title": "I'm Sure Your Plan is Sound",
+            "year": 2020
+        },
+        {
+            "author": "ijustwanttodestroy",
+            "genre": "Gen",
+            "status": 1,
+            "tags": [
+                "slow burn",
+                "angst",
+                "humor",
+                "depression",
+                "addiction"
+            ],
+            "title": "to die (and retry)",
+            "year": 2022
+        }
+    ],
+    "password": "1234",
+    "username": "Pallette"
+}

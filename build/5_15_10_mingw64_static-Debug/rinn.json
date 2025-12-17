@@ -1,0 +1,133 @@
+{
+    "books": [
+        {
+            "author": "LieArthur",
+            "genre": "Slash",
+            "status": 1,
+            "tags": [
+                "hurt/comfort",
+                "angst",
+                "violence",
+                "major character death"
+            ],
+            "title": "An Earnest Prayer",
+            "year": 2024
+        },
+        {
+            "author": "Vaimeta",
+            "genre": "Gen",
+            "status": 0,
+            "tags": [
+                "AU",
+                "hurt/comfort",
+                "angst",
+                "BAMF"
+            ],
+            "title": "When one thing ends, another can begin",
+            "year": 2020
+        },
+        {
+            "author": "KiaraMGrey",
+            "genre": "Slash",
+            "status": 2,
+            "tags": [
+                "AU",
+                "fluff",
+                "slow burn",
+                "angst"
+            ],
+            "title": "Paper Wings, Glass Hearts",
+            "year": 2019
+        },
+        {
+            "author": "WolfRampant",
+            "genre": "Multi",
+            "status": 1,
+            "tags": [
+                "abuse",
+                "angst",
+                "victim",
+                "hurt/comfort"
+            ],
+            "title": "nobody's watching",
+            "year": 2019
+        },
+        {
+            "author": "ShesAKillerQueen98",
+            "genre": "Slash",
+            "status": 0,
+            "tags": [
+                "soft",
+                "hurt/comfort",
+                "abuse",
+                "fluff"
+            ],
+            "title": "Angel in Cinders",
+            "year": 2020
+        },
+        {
+            "author": "loserchildhotpants",
+            "genre": "Slash",
+            "status": 0,
+            "tags": [
+                "romance",
+                "fluff",
+                "angst",
+                "humor"
+            ],
+            "title": "Madman and a Fool",
+            "year": 2019
+        },
+        {
+            "author": "soft_october",
+            "genre": "Slash",
+            "status": 1,
+            "tags": [
+                "AU",
+                "slow burn",
+                "fluff",
+                "humor"
+            ],
+            "title": "You Might Think I'm Crazy (All I Want is You)",
+            "year": 2019
+        },
+        {
+            "author": "Flammenkobold",
+            "genre": "Gen",
+            "status": 1,
+            "tags": [
+                "AU",
+                "crossover",
+                "character death"
+            ],
+            "title": "A Tree Full of Monkeys",
+            "year": 2013
+        },
+        {
+            "author": "Blackholeca",
+            "genre": "Gen",
+            "status": 2,
+            "tags": [
+                "vigilante",
+                "BAMF",
+                "angst"
+            ],
+            "title": "Pied Piper",
+            "year": 2019
+        },
+        {
+            "author": "LowlyWriter",
+            "genre": "Gen",
+            "status": 0,
+            "tags": [
+                "hurt/comfort",
+                "slow build",
+                "anxiety"
+            ],
+            "title": "Yuuei Survival Guide",
+            "year": 2023
+        }
+    ],
+    "password": "1234",
+    "username": "rinn"
+}

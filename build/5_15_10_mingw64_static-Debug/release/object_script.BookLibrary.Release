@@ -1,0 +1,10 @@
+release/book.o
+release/compositecomponent.o
+release/dialog.o
+release/listmanager.o
+release/main.o
+release/mainwindow.o
+release/sortstrategy.o
+release/user.o
+release/moc_dialog.o
+release/moc_mainwindow.o

@@ -1,0 +1,97 @@
+{
+    "books": [
+        {
+            "author": "Miraculous_Content",
+            "genre": "Get",
+            "status": 2,
+            "tags": [
+                "salt",
+                "hurt/comfort",
+                "AU"
+            ],
+            "title": "Snippets",
+            "year": 2019
+        },
+        {
+            "author": "Im_Sorry_Buddy",
+            "genre": "Get",
+            "status": 1,
+            "tags": [
+                "AU",
+                "angst",
+                "hurt/comfort",
+                "injury"
+            ],
+            "title": "For the Forgotten Ones",
+            "year": 2023
+        },
+        {
+            "author": "Noffermans",
+            "genre": "Multi",
+            "status": 0,
+            "tags": [
+                "injury",
+                "angst",
+                "swearing"
+            ],
+            "title": "I'll always bounce back",
+            "year": 2022
+        },
+        {
+            "author": "Sye_Dye",
+            "genre": "Multi",
+            "status": 0,
+            "tags": [
+                "angst",
+                "hurt/comfort",
+                "sad",
+                "fluff",
+                "slow build"
+            ],
+            "title": "Duplicate The Terror",
+            "year": 2021
+        },
+        {
+            "author": "AcidGreenFlames",
+            "genre": "Slash",
+            "status": 2,
+            "tags": [
+                "violance",
+                "hurt",
+                "history"
+            ],
+            "title": "The Party",
+            "year": 2023
+        },
+        {
+            "author": "Radar1388",
+            "genre": "Get",
+            "status": 0,
+            "tags": [
+                "romance",
+                "fluff",
+                "drama",
+                "hurt/comfort",
+                "slow burn"
+            ],
+            "title": "I'm Sure Your Plan is Sound",
+            "year": 2020
+        },
+        {
+            "author": "ijustwanttodestroy",
+            "genre": "Gen",
+            "status": 1,
+            "tags": [
+                "slow burn",
+                "angst",
+                "humor",
+                "depression",
+                "addiction"
+            ],
+            "title": "to die (and retry)",
+            "year": 2022
+        }
+    ],
+    "password": "0987",
+    "username": "erin"
+}

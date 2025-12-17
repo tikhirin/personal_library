@@ -1,0 +1,10 @@
+debug/book.o
+debug/compositecomponent.o
+debug/dialog.o
+debug/listmanager.o
+debug/main.o
+debug/mainwindow.o
+debug/sortstrategy.o
+debug/user.o
+debug/moc_dialog.o
+debug/moc_mainwindow.o
